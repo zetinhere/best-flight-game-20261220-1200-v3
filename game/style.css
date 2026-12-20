@@ -1,0 +1,34 @@
+/* Emberwing — full-viewport stage, the canvas carries the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #160b22;
+  overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 50% 110%, #4a1630 0%, #24102e 55%, #120818 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.65);
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback {
+  color: #f3ddba;
+  max-width: 34rem;
+  padding: 2rem;
+  text-align: center;
+  line-height: 1.55;
+}
+#fallback h1 { color: #ffb257; letter-spacing: 0.04em; }
